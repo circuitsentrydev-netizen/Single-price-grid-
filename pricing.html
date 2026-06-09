@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>DevLearn — Pricing</title>
+</head>
+<body class="pricing-page">
+
+  <nav class="nav">
+    <a href="index.html" class="nav__logo">DevLearn</a>
+    <ul class="nav__links">
+      <li><a href="index.html" class="nav__link">Home</a></li>
+      <li><a href="courses.html" class="nav__link">Courses</a></li>
+      <li><a href="pricing.html" class="nav__link active">Pricing</a></li>
+    </ul>
+  </nav>
+
+  <main class="pricing-wrap">
+    <div class="card fade-up">
+      <section class="card__top">
+        <h1 class="card__heading">Join our community</h1>
+        <p class="card__guarantee">30-day, hassle-free money back guarantee</p>
+        <p class="card__description">Gain access to our full library of tutorials along with expert code reviews. Perfect for any developers who are serious about honing their skills.</p>
+      </section>
+      <div class="card__bottom">
+        <section class="card__subscription">
+          <h2 class="card__section-title">Monthly Subscription</h2>
+          <div class="card__price-row">
+            <span class="card__price">$29</span>
+            <span class="card__per-month">per month</span>
+          </div>
+          <p class="card__access">Full access for less than $1 a day</p>
+          <button class="card__button" id="signUpBtn">Sign Up</button>
+        </section>
+        <section class="card__why">
+          <h2 class="card__section-title">Why Us</h2>
+          <ul class="card__features">
+            <li>Tutorials by industry experts</li>
+            <li>Peer &amp; expert code review</li>
+            <li>Coding exercises</li>
+            <li>Access to our GitHub repos</li>
+            <li>Community forum</li>
+            <li>Flashcard decks</li>
+            <li>New videos every week</li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="signUpModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal__close" id="modalClose" aria-label="Close">&times;</button>
+
+      <div class="modal__form-view" id="formView">
+        <h2 class="modal__title" id="modalTitle">Create your account</h2>
+        <p class="modal__sub">Start your 30-day free trial. No credit card required.</p>
+
+        <form id="signUpForm" novalidate>
+          <div class="form-group">
+            <label class="form-label" for="fullName">Full Name</label>
+            <input class="form-input" type="text" id="fullName" placeholder="Jane Smith" autocomplete="name">
+            <span class="form-error" id="nameError"></span>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="email">Email Address</label>
+            <input class="form-input" type="email" id="email" placeholder="jane@example.com" autocomplete="email">
+            <span class="form-error" id="emailError"></span>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="password">Password</label>
+            <input class="form-input" type="password" id="password" placeholder="Min. 8 characters">
+            <span class="form-error" id="passwordError"></span>
+          </div>
+          <button class="modal__submit" type="submit">Start Learning — $29/mo</button>
+        </form>
+      </div>
+
+      <div class="modal__success-view" id="successView">
+        <div class="modal__success-icon">✓</div>
+        <h2 class="modal__title">You're in!</h2>
+        <p class="modal__sub">Welcome to DevLearn. Check your inbox for a confirmation email to get started.</p>
+        <button class="modal__submit" id="doneBtn">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>&copy; 2026 DevLearn. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
